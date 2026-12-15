@@ -7,6 +7,7 @@ Aspiring **cloud engineer** and Computer Science undergraduate from **Faisalabad
 - 🛡️ Building **PhishGuard** — a static file-intelligence toolkit (file hashes, real file type, PDF red flags)
 - 🎓 Certified by Google and Johns Hopkins University (see below)
 - 🌐 Portfolio: [muhammadsaqlain.net](https://muhammadsaqlain.net)
+- 🏅 Badges: [Credly](https://www.credly.com/users/muhammadsaqlain-tech)
 - 📫 Reach me: muhammadsaqlain4787@gmail.com · [LinkedIn](https://linkedin.com/in/muhammadsaqlain-tech)
 
 ## Tech stack
@@ -49,6 +50,7 @@ Aspiring **cloud engineer** and Computer Science undergraduate from **Faisalabad
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-muhammadsaqlain.net-black?style=flat-square)](https://muhammadsaqlain.net)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/muhammadsaqlain-tech)
+[![Credly](https://img.shields.io/badge/Credly-Badges-FF6B00?style=flat-square)](https://www.credly.com/users/muhammadsaqlain-tech)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:muhammadsaqlain4787@gmail.com)
 
 Open to remote internships in cloud, networking and IT support.
