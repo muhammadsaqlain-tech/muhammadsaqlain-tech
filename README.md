@@ -5,7 +5,7 @@ Aspiring **cloud engineer** and Computer Science undergraduate from **Faisalabad
 - ☁️ Learning **AWS** (SAA theory) and **networking** at CCNA level
 - 🐧 Comfortable with **Linux**, **Python** scripting and **C#/.NET**
 - 🛡️ Building **PhishGuard** — a static file-intelligence toolkit (file hashes, real file type, PDF red flags)
-- 🎓 Certified by Google and Johns Hopkins University (see below)
+- 🎓 Certified by IBM, Microsoft, Google and Johns Hopkins University (see below)
 - 🌐 Portfolio: [muhammadsaqlain.net](https://muhammadsaqlain.net)
 - 🏅 Badges: [Credly](https://www.credly.com/users/muhammadsaqlain-tech)
 - 📫 Reach me: muhammadsaqlain4787@gmail.com · [LinkedIn](https://linkedin.com/in/muhammadsaqlain-tech)
@@ -26,6 +26,9 @@ Aspiring **cloud engineer** and Computer Science undergraduate from **Faisalabad
 
 ## Certifications
 
+- 🎓 **IBM** — [Introduction to Cloud Computing](https://coursera.org/verify/WEU76O5DWWCD) (Coursera, 2026) · [Credly badge](https://www.credly.com/earner/earned/badge/5f17cfd6-be63-4d10-b642-e8fdc0cdde20)
+- 🎓 **Microsoft** — [Introduction to Networking and Cloud Computing](https://coursera.org/verify/BYVRIOA28AMR) (Coursera, 2026)
+- 🎓 **IBM** — [Hands-on Introduction to Linux Commands and Shell Scripting](https://coursera.org/verify/B0YRWSR97AV8) (Coursera, 2026) · [Credly badge](https://www.credly.com/earner/earned/badge/0781a2ac-902f-4872-b636-d50f1898526f)
 - 🎓 **Google** — [Technical Support Fundamentals](https://coursera.org/verify/YG0T0H0NZ019) (Coursera, 2026)
 - 🎓 **Johns Hopkins University** — [HTML, CSS & JavaScript for Web Developers](https://coursera.org/verify/5JKNPKEJN7OV) (Coursera, 2026)
 
